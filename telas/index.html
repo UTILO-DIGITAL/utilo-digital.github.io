@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Telas</title>
+<!-- T0620: la app de Marta Canela (Telas), sobre el núcleo 5.0 (nucleo/nucleo.js) y su Excel GESTION. Llama al proyecto
+     «TELAS» de utilo-apps (clientes/telas/config.json: api = la /exec de su deploymentId). Entrar con Google, con el ID
+     de cliente del proyecto «Utilo web», como las demás páginas. Su marca, en marca.css (T0610); sus iconos, de
+     clientes/telas/config.json · icono con herramientas/iconos.js. -->
+<link rel="manifest" href="manifest.webmanifest?v=1">
+<link rel="apple-touch-icon" href="icono-180.png?v=1">
+<link rel="icon" href="icono-192.png?v=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Telas">
+<meta name="theme-color" content="#FAFAF7">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="marca.css?v=887f38c9ea">
+<link rel="stylesheet" href="../estilos/nucleo.css?v=f6b4c73e68">
+<link rel="stylesheet" href="../estilos/nucleo-2.css?v=f0b286e6cd">
+<script>
+  window.KANBAN = {
+    clave: 'telas',
+    marca: 'telas',
+    nombreApp: 'Telas',
+    google: '405319382307-oido241fdeknsvv2mub9u9e6qh9tao6h.apps.googleusercontent.com',
+    proyecto: '405319382307',
+    clavePicker: 'AIzaSyAZXmBAdcHLu2mdYeljY_WMe5w6iVn6hLg',
+    api: 'https://script.google.com/macros/s/AKfycbyL6KgjQSOr91MCtefpzTCc8YZYKunYZPdxpFVvozDYAqiVrFATjaBJDm1cjIj3y-j0Kw/exec'
+  };
+  // T0740: la letra sigue el tamaño de texto del iPhone (Ajustes › Pantalla y brillo › Tamaño del texto) y el modo oscuro
+  // se puede elegir en Perfil › Aspecto. Aparte del KANBAN de arriba, que es igual que el del catálogo (probar-catalogo.js).
+  window.KANBAN.letraDelSistema = true;
+  window.KANBAN.modoOscuro = true;
+</script>
+</head>
+<body class="u">
+<div class="kz"><div class="kz-caja kz-centro" role="status"><div class="u-carga"></div><p>Cargando…</p></div></div>
+<script src="../kanban4/google.js?v=c9f21f6d17"></script>
+<script src="../kanban4/tablas.js?v=3a84a78f0f"></script>
+<script src="../nucleo/nucleo.js?v=d842f16cf3"></script>
+<script src="../nucleo/elegir.js?v=a2237f3aba"></script>
+</body>
+</html>

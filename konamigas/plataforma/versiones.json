@@ -1,0 +1,115 @@
+{
+  "version": "5.43-2.8",
+  "versiones": [
+    {
+      "v": "5.43-2.8",
+      "fecha": "21/12/2026",
+      "novedades": [
+        "En el ordenador, Hoy aprovecha todo el ancho: lo que hay que hacer hoy o mañana arriba y en grande, lo atrasado a su lado por sección, y la semana y la caja a la derecha.",
+        "El mensaje de la señal y el del estado del equipo llevan la cuenta de Konamigas para pagar por transferencia."
+      ]
+    },
+    {
+      "v": "5.42-2.7",
+      "fecha": "18/12/2026",
+      "novedades": [
+        "En la ficha de un equipo se apuntan los días que no puede jugar: el calendario no le pone partido esos días y, si ya lo tiene, se mueve a otro día en que pueden los dos.",
+        "A los equipos que solo están en lista de espera ya no se les pide la señal: se les pide, con 7 días para pagarla, cuando les dais liga.",
+        "Borrar, anular o quitar algo se confirma siempre en la misma ventana, con «Cancelar» y la acción en rojo; quitar un horario o unos días de la temporada ya pregunta antes.",
+        "Las pantallas se leen mejor: menos tamaños de letra, botones más fáciles de tocar en el móvil y, si una búsqueda no encuentra nada, te dice qué hacer.",
+        "La página pública de las ligas lleva la imagen de Konamigas y enlaza con la inscripción.",
+        "Un partido se puede dar por perdido por alineación indebida, con su multa y sin que salga como no presentado."
+      ]
+    },
+    {
+      "v": "5.41-2.6",
+      "fecha": "16/12/2026",
+      "novedades": [
+        "Cada competición dice si tiene carta de aplazamiento; en las que no, aplazar un partido se paga siempre y la inscripción lo explica."
+      ]
+    },
+    {
+      "v": "5.41-2.5",
+      "fecha": "16/12/2026",
+      "novedades": [
+        "Cuando un equipo no puede a la hora de su partido, Ligas propone con qué partido intercambiarla, repartiendo por turno las horas que nadie quiere, y te deja avisar a las capitanas por WhatsApp; las que te falten, en Hoy.",
+        "Al abrir una sección por primera vez ves la forma de lo que va a salir mientras carga; al volver, lo último que viste sale al momento y se pone al día solo.",
+        "En la ficha de cada jugadora se ve si no aceptó el tratamiento de datos o el derecho de imagen, y en Jugadoras puedes ver solo las que no dieron permiso para sus datos."
+      ]
+    },
+    {
+      "v": "5.40-2.4",
+      "fecha": "15/12/2026",
+      "novedades": [
+        "Puedes dar de baja a una jugadora de un equipo desde su ficha, y al cambiarla de equipo ves antes su camiseta nueva y lo que se cobra.",
+        "Puedes cambiar el modelo de camiseta de una competición a mitad de temporada, desde una fecha: lo que falta por pedir sale con el modelo nuevo y lo ya pedido o entregado no cambia.",
+        "Puedes cambiar de liga a un equipo a mitad de temporada desde su ficha, viendo antes qué pasará con sus partidos y su clasificación.",
+        "Las facturas pendientes llevan la cuenta de Konamigas para pagarlas por transferencia.",
+        "Al corregir a una jugadora, el nombre y los apellidos van por separado, y se puede poner su Instagram y un teléfono de otro país.",
+        "Las categorías de ingresos y gastos se crean y se cambian en Ajustes, y un movimiento puede pasar de gasto a ingreso o entre cuentas."
+      ]
+    },
+    {
+      "v": "5.39-2.3",
+      "fecha": "13/12/2026",
+      "novedades": [
+        "Desde la página de inscripciones llegas con un toque al calendario y la clasificación de las ligas.",
+        "En la clasificación, los equipos empatados a puntos se ordenan por los partidos entre ellos, como en LaLiga, y se dice por qué va cada uno delante.",
+        "Hoy avisa a las socias de los premios que faltan por entregar, en rojo si la competición ya ha acabado, y Temporada enseña en cada competición qué premios faltan.",
+        "En tu Perfil, «Pedir a Utilo»: pídenos un cambio, cuéntanos un fallo o pregúntanos una duda, y mira cómo va.",
+        "Las facturas emitidas tienen su PDF, que se ve y se manda al equipo con un botón, y los PDF de cada trimestre se bajan juntos para la gestoría."
+      ]
+    },
+    {
+      "v": "5.38.1-2.2.1",
+      "fecha": "12/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.38-2.2",
+      "fecha": "11/12/2026",
+      "novedades": [
+        "Cualquiera puede ver sin entrar el calendario, los resultados y la clasificación de las ligas y de la Kopa en app.konamigas.com/competiciones."
+      ]
+    },
+    {
+      "v": "5.37-2.1",
+      "fecha": "06/12/2026",
+      "novedades": [
+        "Desde la ficha de cada persona en Ajustes puedes ver lo que ve ella en su Hoy, solo para mirar.",
+        "La página de inscripción se lee mejor: los formularios van en una sola columna, al abrirla se ve la forma de la página mientras carga y los textos son más claros.",
+        "En Hoy sale el paso que toca para preparar cada competición, desde cuatro meses antes de que empiece, y al tocarlo te lleva a Temporada.",
+        "En la ficha de cobros de cada equipo podéis apuntar un descuento a su inscripción, con su motivo, y ver al momento lo que le queda por pagar.",
+        "En Ligas, los premios de la temporada: apuntas cada uno una vez para todas las ligas y fases que quieras, la aplicación te propone la ganadora al jugarse la final y apuntas cuándo se entregó, con lo que cuestan frente al presupuesto.",
+        "En Economía, lo que aún está a cero sale «0,00 €», sin el «−» delante.",
+        "En Ligas, la liga y sus datos se leen de un vistazo y, mientras se cargan, se ve ya la forma de la pantalla.",
+        "Al preparar una competición, podéis elegir si sale ya en la web o esperar a tenerla lista; mientras no sale, nadie la ve ni se puede inscribir."
+      ]
+    },
+    {
+      "v": "5.36-2.0",
+      "fecha": "06/12/2026",
+      "novedades": [
+        "En Equipos tienes cada equipo y cada jugadora con lo que pide algo arriba, y puedes darlo por bueno, dejarlo para otro día o escribir a la capitana con el mensaje ya hecho.",
+        "Las fotos de equipos y jugadoras se suben de una vez y se asignan solas por el nombre del archivo.",
+        "Al generar el calendario de una liga salen también sus semifinales, final y tercer puesto, y se guardan con él.",
+        "Si vuestro equipo ya juega con nosotras, la capitana lo apunta a una competición nueva con un código que le llega al correo, sin volver a rellenar nada.",
+        "Las tareas del equipo ya están en la plataforma, con su tablero, su calendario y su ficha, también en el móvil.",
+        "En Equipos, la pestaña Cobros dice qué debe cada equipo y qué ha vencido; al apuntar un pago se reparte solo y la señal confirma el equipo.",
+        "Las camisetas se llevan desde la plataforma: qué falta a cada equipo, el stock, los pedidos al proveedor y el recuento, y el árbitro marca en el campo las que entrega.",
+        "La Kopa se monta en la plataforma por días: cada equipo juega el día que puede, un partido por semana en su grupo, la eliminatoria de su día hasta semifinales y la fase final todas juntas; por niveles como las ligas, con la selección de cada equipo y su bandera, y el cuadro que se rellena solo con cada resultado.",
+        "Vuelve a funcionar el acta de los partidos («¿Qué pasó?») y la consulta de las ligas sin entrar.",
+        "Al entrar, «Hoy» enseña a cada uno lo que tiene pendiente, lo más urgente arriba, y bajo tu nombre ves lo que cobras, por qué, tu caja y tus datos.",
+        "Al apuntaros a la Kopa elegís vuestra selección (cada una es de un solo equipo: la primera que la coge se la queda), marcáis los días que podéis y, si sois un equipo nuevo, decís en corto cómo os veis."
+      ]
+    },
+    {
+      "v": "5.35-1.0",
+      "fecha": "04/12/2026",
+      "novedades": [
+        "La Economía ya está en la plataforma: los cobros y los gastos, quién tiene el dinero, las facturas, el IVA de cada trimestre, el presupuesto y lo que deja cada liga, en un solo sitio.",
+        "Preparar la temporada de principio a fin: repartir los equipos por nivel y día, cerrar cada liga, avisar a las capitanas, abrir los colores y sacar el calendario de cada liga, con lo que falta siempre a la vista."
+      ]
+    }
+  ]
+}

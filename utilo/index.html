@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><!-- T0224: pantalla completa (zona segura del iPhone) y sin zoom; el mismo que kanban4/app.js · VIEWPORT -->
+<title>Kanban Utilo</title>
+<!-- T0222: iconos de herramientas/iconos.js (utilo-apps), desde clientes/<cliente>/config.json · icono. Al cambiarlos, sube ?v= aquí y VERSION_ICONO en kanban4/app.js. -->
+<link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="apple-touch-icon" href="icono-180.png?v=2">
+<link rel="icon" href="icono-192.png?v=2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kanban Utilo">
+<meta name="theme-color" content="#0E8A7A">
+<!-- T0150: estilos comunes (PROTOCOLO DISEÑO UTILO). Los colores solo están en marca.css. -->
+<link rel="stylesheet" href="marca.css?v=d471c7429c">
+<link rel="stylesheet" href="../estilos/base.css?v=ab321f4766">
+<script>
+  window.KANBAN = {
+    clave: 'utilo',
+    marca: 'utilo', // T0150: usa utilo/marca.css y estilos/base.css
+    nombreApp: 'Kanban Utilo',
+    color: '#0E8A7A',
+    // T0177: UTILO_CORE 4.0 (entrar con Google). Antes: la API del script del DAILY con PIN (AKfycbzCs0IC…), que sigue existiendo para volver atrás.
+    google: '405319382307-oido241fdeknsvv2mub9u9e6qh9tao6h.apps.googleusercontent.com',
+    proyecto: '405319382307',
+    clavePicker: 'AIzaSyAZXmBAdcHLu2mdYeljY_WMe5w6iVn6hLg',
+    api: 'https://script.google.com/macros/s/AKfycbxNfZD5Yzx-Oe7v6tdnl8q-tIJ4POniOu4HvPqH25D4SQYclcNh1lkFRyBbgDB0hfF3Ww/exec',
+    // T0406: desde T0402 (06/11/2026) el DAILY está en el Supabase de Utilo y se trabaja en utilo/plataforma/.
+    // Este kanban lee el Sheet antiguo: solo para mirar, con aviso, y sin dejar guardar nada.
+    soloLectura: {
+      texto: 'Este es el kanban antiguo: solo para mirar. Lo que cambies aquí no se guarda. Se trabaja en la plataforma nueva.',
+      boton: 'Ir a la plataforma nueva',
+      enlace: 'https://utilo-digital.github.io/utilo-web/utilo/plataforma/'
+    }
+  };
+</script>
+</head>
+<body class="u">
+<div class="kz"><div class="kz-caja kz-centro" role="status"><div class="u-carga"></div><p>Cargando…</p></div></div>
+<script src="../kanban4/google.js?v=c9f21f6d17"></script>
+<script src="../kanban4/app.js?v=3e1191b1c0"></script>
+</body>
+</html>

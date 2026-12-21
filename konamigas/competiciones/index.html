@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Ehdap9nQvz3hTOdgEghSC0zZU223okBKwRrq+D8ETyQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://bizkhbuahaqmxmlrdios.supabase.co wss://bizkhbuahaqmxmlrdios.supabase.co https://kkeiitpfuxvosmiehftd.supabase.co wss://kkeiitpfuxvosmiehftd.supabase.co; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Competiciones · Konamigas</title>
+<meta name="description" content="Calendario, resultados, clasificación y goleadoras de las ligas de Konamigas y de la Kopa.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Competiciones · Konamigas">
+<meta property="og:description" content="Calendario, resultados, clasificación y goleadoras de las ligas de Konamigas y de la Kopa.">
+<!-- T0395: la consulta pública de Ligas de Konamigas (clientes/konamigas/competiciones de utilo-apps), sin entrar: calendario,
+     resultados, clasificación y goleadoras con la sección Ligas solo para ver (nucleo/publica-supabase.js). Lee con la clave
+     publishable solo lo que la base deja ver sin entrar, sin el robot de Apps Script. En producción, en
+     app.konamigas.com/competiciones/ (T0337). montaje.js lo escribe node herramientas/montar.js konamigas/competiciones --web. Iconos, los de konamigas/. -->
+<link rel="apple-touch-icon" href="../icono-180.png?v=2">
+<link rel="icon" href="../icono-192.png?v=2">
+<meta name="theme-color" content="#020252">
+<link rel="stylesheet" href="../marca.css?v=546abc2b07">
+<link rel="stylesheet" href="../../estilos/base.css?v=ab321f4766">
+<link rel="stylesheet" href="publica.css?v=5463007df6"><!-- T1010: la marca entera (es pública) -->
+<script>
+  window.KANBAN = {
+    clave: 'konamigas-competiciones',
+    marca: 'konamigas',
+    nombreApp: 'Konamigas',
+    logo: '../icono-192.png?v=2',
+    inicio: '../inscribir/',
+    palabra: 'Ligas',
+    pie: [['Inscribe a tu equipo ›', '../inscribir/'], ['Instagram @konamigasbarcelona', 'https://www.instagram.com/konamigasbarcelona/'],
+      ['Privacidad', '../inscribir/?f=privacidad'], ['Aviso legal', '../inscribir/?f=aviso-legal'], ['Protección de menores', '../inscribir/?f=proteccion']]
+  };
+</script>
+</head>
+<body class="u pub-k">
+<div class="kz"><div class="kz-caja kz-centro" role="status"><div class="u-carga"></div><p>Cargando las competiciones…</p></div></div>
+<script src="montaje.js?v=bfaff356a7"></script>
+<script src="../../kanban4/tablas.js?v=3a84a78f0f"></script>
+<script src="../../nucleo/supabase.js?v=29c607483b"></script>
+<script src="../../nucleo/publica-supabase.js?v=cd09244615"></script>
+</body>
+</html>

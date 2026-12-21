@@ -1,0 +1,57 @@
+{
+  "version": "5.43-1.4",
+  "versiones": [
+    {
+      "v": "5.43-1.4",
+      "fecha": "21/12/2026",
+      "novedades": [
+        "En el ordenador, Hoy aprovecha todo el ancho: lo que hay que hacer hoy o mañana arriba y en grande, lo atrasado a su lado por sección, y la semana y la caja a la derecha.",
+        "El mensaje de la señal y el del estado del equipo llevan la cuenta de Konamigas para pagar por transferencia."
+      ]
+    },
+    {
+      "v": "5.42-1.3",
+      "fecha": "18/12/2026",
+      "novedades": [
+        "En la ficha de un equipo se apuntan los días que no puede jugar: el calendario no le pone partido esos días y, si ya lo tiene, se mueve a otro día en que pueden los dos.",
+        "A los equipos que solo están en lista de espera ya no se les pide la señal: se les pide, con 7 días para pagarla, cuando les dais liga.",
+        "Borrar, anular o quitar algo se confirma siempre en la misma ventana, con «Cancelar» y la acción en rojo; quitar un horario o unos días de la temporada ya pregunta antes.",
+        "Las pantallas se leen mejor: menos tamaños de letra, botones más fáciles de tocar en el móvil y, si una búsqueda no encuentra nada, te dice qué hacer.",
+        "La página pública de las ligas lleva la imagen de Konamigas y enlaza con la inscripción.",
+        "Un partido se puede dar por perdido por alineación indebida, con su multa y sin que salga como no presentado."
+      ]
+    },
+    {
+      "v": "5.41-1.2",
+      "fecha": "16/12/2026",
+      "novedades": [
+        "Puedes dar de baja a una jugadora de un equipo desde su ficha, y al cambiarla de equipo ves antes su camiseta nueva y lo que se cobra.",
+        "Puedes cambiar el modelo de camiseta de una competición a mitad de temporada, desde una fecha: lo que falta por pedir sale con el modelo nuevo y lo ya pedido o entregado no cambia.",
+        "Puedes cambiar de liga a un equipo a mitad de temporada desde su ficha, viendo antes qué pasará con sus partidos y su clasificación.",
+        "Las facturas pendientes llevan la cuenta de Konamigas para pagarlas por transferencia.",
+        "Al corregir a una jugadora, el nombre y los apellidos van por separado, y se puede poner su Instagram y un teléfono de otro país.",
+        "Las categorías de ingresos y gastos se crean y se cambian en Ajustes, y un movimiento puede pasar de gasto a ingreso o entre cuentas.",
+        "Cuando un equipo no puede a la hora de su partido, Ligas propone con qué partido intercambiarla, repartiendo por turno las horas que nadie quiere, y te deja avisar a las capitanas por WhatsApp; las que te falten, en Hoy.",
+        "Al abrir una sección por primera vez ves la forma de lo que va a salir mientras carga; al volver, lo último que viste sale al momento y se pone al día solo.",
+        "En la ficha de cada jugadora se ve si no aceptó el tratamiento de datos o el derecho de imagen, y en Jugadoras puedes ver solo las que no dieron permiso para sus datos.",
+        "Cada competición dice si tiene carta de aplazamiento; en las que no, aplazar un partido se paga siempre y la inscripción lo explica."
+      ]
+    },
+    {
+      "v": "5.39-1.1",
+      "fecha": "13/12/2026",
+      "novedades": [
+        "Desde la página de inscripciones llegas con un toque al calendario y la clasificación de las ligas.",
+        "En la clasificación, los equipos empatados a puntos se ordenan por los partidos entre ellos, como en LaLiga, y se dice por qué va cada uno delante.",
+        "Hoy avisa a las socias de los premios que faltan por entregar, en rojo si la competición ya ha acabado, y Temporada enseña en cada competición qué premios faltan.",
+        "En tu Perfil, «Pedir a Utilo»: pídenos un cambio, cuéntanos un fallo o pregúntanos una duda, y mira cómo va.",
+        "Las facturas emitidas tienen su PDF, que se ve y se manda al equipo con un botón, y los PDF de cada trimestre se bajan juntos para la gestoría."
+      ]
+    },
+    {
+      "v": "5.38-1.0",
+      "fecha": "11/12/2026",
+      "novedades": []
+    }
+  ]
+}

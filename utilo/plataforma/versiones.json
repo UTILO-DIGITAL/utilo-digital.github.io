@@ -1,0 +1,300 @@
+{
+  "version": "5.43-1.28",
+  "versiones": [
+    {
+      "v": "5.43-1.28",
+      "fecha": "21/12/2026",
+      "novedades": [
+        "Al abrir una tarea del tablero, su ficha empieza siempre arriba, aunque la anterior estuviera leída hasta abajo."
+      ]
+    },
+    {
+      "v": "5.42-1.27",
+      "fecha": "18/12/2026",
+      "novedades": [
+        "Borrar, anular o quitar algo se confirma siempre en la misma ventana, con «Cancelar» y la acción en rojo; quitar un horario o unos días de la temporada ya pregunta antes.",
+        "Las pantallas se leen mejor: menos tamaños de letra, botones más fáciles de tocar en el móvil y, si una búsqueda no encuentra nada, te dice qué hacer."
+      ]
+    },
+    {
+      "v": "5.41-1.26.1",
+      "fecha": "16/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.41-1.26",
+      "fecha": "16/12/2026",
+      "novedades": [
+        "Al abrir una sección por primera vez ves la forma de lo que va a salir mientras carga; al volver, lo último que viste sale al momento y se pone al día solo.",
+        "En Avance ves cada día si la pila de tareas baja o sube, en total y por iniciativa, y qué entró y qué se cerró."
+      ]
+    },
+    {
+      "v": "5.38.3-1.25.2",
+      "fecha": "13/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.38.2-1.25.1",
+      "fecha": "12/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.38-1.25",
+      "fecha": "11/12/2026",
+      "novedades": [
+        "En Para mí, «Lo siguiente» te dice con qué tareas ponerte ahora y por qué, cuáles puedes llevar a la vez y cuáles esperan a otra; al aprobar una tarea ves cuáles pasan a la cola."
+      ]
+    },
+    {
+      "v": "5.34-1.24.2",
+      "fecha": "04/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.33.1-1.24.1",
+      "fecha": "04/12/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.32.1-1.24",
+      "fecha": "21/11/2026",
+      "novedades": [
+        "En las fichas, cada dato se cambia tocándolo y se guarda solo; desde la misma ficha se añaden y se quitan sus personas de contacto y lo demás que va con ella.",
+        "En el iPhone y el iPad la app se maneja como una de Apple: tocar arriba vuelve al principio, mantener apretado ya no abre menús y la ficha deja siempre a la vista su botón de cerrar."
+      ]
+    },
+    {
+      "v": "5.31-1.23",
+      "fecha": "20/11/2026",
+      "novedades": [
+        "En el móvil, si tu app tiene muchas secciones, la barra de abajo enseña las cuatro primeras y «Más» con el resto, y los nombres ya no se parten.",
+        "Nueva sección Uso: quién entra en la app de cada cliente, qué usa y dónde se atasca."
+      ]
+    },
+    {
+      "v": "5.25-1.22.1",
+      "fecha": "18/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.24-1.22",
+      "fecha": "17/11/2026",
+      "novedades": [
+        "La ficha de una tarea en revisión trae su plan de pruebas con un botón «Copiar», listo para que Claude en Chrome lo pruebe en el ordenador y en el móvil."
+      ]
+    },
+    {
+      "v": "5.23.1-1.21.2",
+      "fecha": "12/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.23-1.21.1",
+      "fecha": "11/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.23-1.21",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "Puedes aprobar una tarea desde su ficha o desde la app de DEV: se fusiona su cambio y pasa a «Por publicar», que ahora tiene su propia columna."
+      ]
+    },
+    {
+      "v": "5.22-1.20",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "La ficha de una tarea en revisión dice dónde mirarla y qué mirar, y «Verlo en DEV» la abre en la app DEV ya en su rama y con quién entrar."
+      ]
+    },
+    {
+      "v": "5.21-1.19",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "Puedes pedir cambios en una tarea en revisión desde su ficha o desde la app DEV: vuelve a la cola con lo que escribas y su tarjeta lo dice."
+      ]
+    },
+    {
+      "v": "5.20-1.18",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "En la ficha de una tarea, «Que lo haga Claude» se la pasa al agente sin salir de la plataforma y, si no puede hacerla, dice por qué."
+      ]
+    },
+    {
+      "v": "5.19-1.17",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "Las preguntas de tus tareas te llegan como aviso al móvil y, al tocarlo, se abre la tarea para responderla ahí mismo."
+      ]
+    },
+    {
+      "v": "5.18-1.16",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "El robot de las tareas autónomas sale también en las ya entregadas, así se ven al filtrar por autónomas."
+      ]
+    },
+    {
+      "v": "5.18-1.15",
+      "fecha": "11/11/2026",
+      "novedades": [
+        "Las tareas autónomas llevan un robot junto a su número y se filtran desde Filtros; se marcan al crearlas o desde la ficha.",
+        "Ya no hay casilla Urgente: lo urgente es la prioridad !!!!, que va delante de todo.",
+        "Desde tu perfil puedes recibir avisos en el móvil aunque no tengas Utilo abierta, y ver cuándo te han llegado."
+      ]
+    },
+    {
+      "v": "5.17-1.14",
+      "fecha": "10/11/2026",
+      "novedades": [
+        "Las entregas pasan solas a En curso en cuanto se empieza una de sus tareas.",
+        "Una entrega con todas sus tareas hechas lo dice en verde y se marca entregada con un botón.",
+        "Las cifras de arriba de Entregas se pulsan para ver solo las listas para entregar, las vencidas, las que tienen atascos o las que esperan."
+      ]
+    },
+    {
+      "v": "5.16.2-1.13.1",
+      "fecha": "10/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.16.1-1.13",
+      "fecha": "10/11/2026",
+      "novedades": [
+        "En el iPhone, la barra de abajo queda pegada al borde y la franja de la hora ya no se difumina (quita Utilo de la pantalla de inicio y vuelve a añadirlo)."
+      ]
+    },
+    {
+      "v": "5.16.1-1.12.1",
+      "fecha": "10/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.16-1.12",
+      "fecha": "10/11/2026",
+      "novedades": [
+        "La Bandeja enseña la conversación con el cliente, avisa cuando el cliente escribe y deja responder varias veces y reabrir una descartada.",
+        "La pantalla de entrar vuelve a verse limpia en el móvil."
+      ]
+    },
+    {
+      "v": "5.15-1.11",
+      "fecha": "09/11/2026",
+      "novedades": [
+        "Al crear una tarea, la prioridad, el tamaño y quién la lleva se eligen siempre, y la épica se propone sola según la entrega."
+      ]
+    },
+    {
+      "v": "5.15-1.10",
+      "fecha": "09/11/2026",
+      "novedades": [
+        "La Bandeja está en la plataforma: ves lo que piden los clientes, respondes, creas la tarea o la descartas, y el menú te dice cuántas nuevas tienes."
+      ]
+    },
+    {
+      "v": "5.14.2-1.9.2",
+      "fecha": "09/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.14.1-1.9.1",
+      "fecha": "09/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.14-1.9",
+      "fecha": "09/11/2026",
+      "novedades": [
+        "La ficha de una tarea se lee de un vistazo, la épica se elige de una lista y, al abrir una tarea desde Para mí o Entregas, «Volver» te deja donde estabas.",
+        "En Tareas y Entregas los filtros están en el mismo sitio, se pueden elegir varias opciones a la vez y, si hay muchas, se buscan."
+      ]
+    },
+    {
+      "v": "5.13-1.8",
+      "fecha": "08/11/2026",
+      "novedades": [
+        "En Tareas, los filtros y las columnas están en un solo botón, como en Entregas, y se crea con el mismo botón +; ya no hace falta recargar en ninguna pantalla."
+      ]
+    },
+    {
+      "v": "5.12-1.7",
+      "fecha": "07/11/2026",
+      "novedades": [
+        "En Entregas, los filtros están en un solo botón, se crea con el botón + y las entregas se ponen al día solas, sin recargar."
+      ]
+    },
+    {
+      "v": "5.11.2-1.6.2",
+      "fecha": "07/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.11.1-1.6.1",
+      "fecha": "07/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.11-1.6",
+      "fecha": "07/11/2026",
+      "novedades": [
+        "Crea entregas desde la plataforma, cambia sus datos pulsándolos, muévelas de estado y añádeles tareas desde su ficha."
+      ]
+    },
+    {
+      "v": "5.10-1.5",
+      "fecha": "07/11/2026",
+      "novedades": [
+        "Entregas tiene un mapa: todas las entregas de cada iniciativa en el tiempo, desde que se empezó a trabajar en ellas hasta su fecha límite, con lo que va tarde, lo atascado y qué espera a qué; al pulsar una, su resumen y sus tareas. Las tarjetas de siempre siguen en «Lista».",
+        "El menú es más corto: Para mí, Tareas y Entregas; tu perfil se abre pulsando tu nombre, arriba a la derecha, y se cierra sin perder dónde estabas."
+      ]
+    },
+    {
+      "v": "5.9-1.4",
+      "fecha": "07/11/2026",
+      "novedades": [
+        "Al entrar, Para mí te enseña lo que espera tu respuesta o tu revisión, lo siguiente de tu cola y lo que va tarde.",
+        "Puedes responder las preguntas de las tareas ahí mismo, sin salir de la plataforma."
+      ]
+    },
+    {
+      "v": "5.8-1.3",
+      "fecha": "07/11/2026",
+      "novedades": [
+        "En la ficha de una tarea, pulsa cualquier dato para cambiarlo ahí mismo.",
+        "En el móvil, mantén pulsada una tarjeta para ordenarla o pasarla a otro estado con el dedo."
+      ]
+    },
+    {
+      "v": "5.7-1.2",
+      "fecha": "06/11/2026",
+      "novedades": [
+        "En el Perfil vuelves a ver qué versión tienes, y al entrar te avisa de las novedades."
+      ]
+    },
+    {
+      "v": "5.6-1.1",
+      "fecha": "06/11/2026",
+      "novedades": [
+        "Al pasar el ratón por la cabecera de una columna ves qué abarca ese estado, y al arrastrar una tarea se marcan las columnas a las que puede ir.",
+        "Puedes ordenar a mano las tareas de una columna arrastrándolas, y el tablero se pone al día solo cuando alguien cambia algo."
+      ]
+    },
+    {
+      "v": "5.5.3-1.0.2",
+      "fecha": "06/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.5.2-1.0.1",
+      "fecha": "06/11/2026",
+      "novedades": []
+    },
+    {
+      "v": "5.5.1-1.0",
+      "fecha": "06/11/2026",
+      "novedades": []
+    }
+  ]
+}
